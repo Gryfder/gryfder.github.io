@@ -13,9 +13,7 @@ import GALLERY_13 from '@/assets/gallery/gallery-13.png';
 import GALLERY_14 from '@/assets/gallery/gallery-14.png';
 import GALLERY_15 from '@/assets/gallery/gallery-15.gif';
 
-export interface GalleryModel {
-  readonly src: string;
-}
+export type GalleryModel = { readonly src: string };
 
 export const GALLERIES: GalleryModel[] = [
   { src: GALLERY_1 },

@@ -6,7 +6,7 @@ import MALAYSIA_FLAG from '@/assets/icon/flag/malaysia.svg';
 import SINGAPORE_FLAG from '@/assets/icon/flag/singapore.svg';
 import TAIWAN_FLAG from '@/assets/icon/flag/taiwan.svg';
 import UNITED_KINGDOM_FLAG from '@/assets/icon/flag/united-kingdom.svg';
-import { FULL_NAME } from '@/model/fursona.model';
+import { FURSONA_FULL_NAME } from '@/model/fursona.model.js';
 
 import CountryLabel from './CountryLabel.vue';
 
@@ -22,7 +22,7 @@ const isThin = computed(() => width.value < 500);
 
     <div class="home-header-body">
       <div class="home-header-title">
-        <b>{{ FULL_NAME }}</b>
+        <b>{{ FURSONA_FULL_NAME }}</b>
         <span>Raven</span>
       </div>
 

@@ -6,7 +6,7 @@ import MALAYSIA_FLAG from '@/assets/icon/flag/malaysia.svg';
 import SINGAPORE_FLAG from '@/assets/icon/flag/singapore.svg';
 import TAIWAN_FLAG from '@/assets/icon/flag/taiwan.svg';
 import UNITED_KINGDOM_FLAG from '@/assets/icon/flag/united-kingdom.svg';
-import { FULL_NAME } from '@/model/fursona.model.js';
+import { FURSONA_FULL_NAME } from '@/model/fursona.model.js';
 import { GALLERIES } from '@/model/gallery.model.js';
 import { SOCIALS } from '@/model/social.model.js';
 
@@ -52,7 +52,7 @@ const sectionGalleryThin = computed(() => sectionGalleryWidth.value < 500);
 
         <div class="home-header-body">
           <div class="home-header-title">
-            <b>{{ FULL_NAME }}</b>
+            <b>{{ FURSONA_FULL_NAME }}</b>
             <span>Chatham Raven</span>
           </div>
 

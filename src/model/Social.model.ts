@@ -13,7 +13,7 @@ import PFP_2_IMAGE from '@/assets/img/pfp-2.webp';
 import PFP_3_IMAGE from '@/assets/img/pfp-3.jpg';
 import PFP_1_IMAGE from '@/assets/img/pfp.webp';
 
-export type SocialModel = {
+export type SocialType = {
   readonly icon: string;
   readonly title: string;
   readonly thumbnail?: string;
@@ -21,7 +21,7 @@ export type SocialModel = {
   readonly href: string;
 };
 
-export const SOCIALS: SocialModel[] = [
+export const SOCIALS: SocialType[] = [
   {
     icon: YOUTUBE_ICON,
     thumbnail: PFP_2_IMAGE,

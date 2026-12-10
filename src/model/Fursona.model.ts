@@ -1,1 +1,1 @@
-export const FULL_NAME = 'Gryfder Deficere';
+export const FURSONA_FULL_NAME = 'Gryfder Deficere';

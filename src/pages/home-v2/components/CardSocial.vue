@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import type { SocialModel } from '@/model/social.model';
+import type { SocialType } from '@/model/social.model';
 
-defineProps<{ item: SocialModel }>();
+defineProps<{ item: SocialType }>();
 </script>
 
 <template>
