@@ -14,7 +14,9 @@ const isThin = computed(() => width.value < 500);
 
 <template>
   <div ref="selfRef" class="page-home-section-gallery">
-    <SectionTitle :style="{ textAlign: isThin ? 'center' : 'left' }">Gallery</SectionTitle>
+    <SectionTitle :style="{ textAlign: isThin ? 'center' : 'left' }">
+      Gallery
+    </SectionTitle>
     <div class="page-home-galleries">
       <img v-for="gallery of GALLERIES" :key="gallery.src" :src="gallery.src" />
     </div>

@@ -18,7 +18,12 @@ watch(routeName, () => refAppBody.value?.scrollTo({ top: 0 }));
 
 <template>
   <div class="app">
-    <div class="app-body" :style="{ 'z-index': '2' }" ref="refAppBody" @scroll="onScroll">
+    <div
+      class="app-body"
+      :style="{ 'z-index': '2' }"
+      ref="refAppBody"
+      @scroll="onScroll"
+    >
       <RouterView :style="{ 'z-index': '1' }" />
     </div>
   </div>

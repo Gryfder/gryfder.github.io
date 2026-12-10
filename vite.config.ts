@@ -33,6 +33,8 @@ export default defineConfig(async (mode) => {
       'import.meta.env.APP_NAME': JSON.stringify(Package.name),
       'import.meta.env.APP_DATE': `"${new Date().toISOString()}"`,
     },
-    resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
+    resolve: {
+      alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
+    },
   };
 });

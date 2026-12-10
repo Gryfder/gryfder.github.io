@@ -43,7 +43,10 @@ const sectionGalleryThin = computed(() => sectionGalleryWidth.value < 500);
 
 <template>
   <div ref="selfRef" class="page-home" :data-wide="selfWide">
-    <div class="page-home-body" :style="{ zIndex: '1', paddingTop: `${paddingTop}px` }">
+    <div
+      class="page-home-body"
+      :style="{ zIndex: '1', paddingTop: `${paddingTop}px` }"
+    >
       <div ref="homeHeaderRef" class="home-header" :data-thin="homeHeaderThin">
         <img src="@/assets/img/pfp.webp" />
 
@@ -87,11 +90,17 @@ const sectionGalleryThin = computed(() => sectionGalleryWidth.value < 500);
       </div>
 
       <div ref="sectionGalleryRef" class="page-home-section-gallery">
-        <SectionTitle :style="{ textAlign: sectionGalleryThin ? 'center' : 'left' }">
+        <SectionTitle
+          :style="{ textAlign: sectionGalleryThin ? 'center' : 'left' }"
+        >
           Gallery
         </SectionTitle>
         <div class="page-home-galleries">
-          <img v-for="gallery of GALLERIES" :key="gallery.src" :src="gallery.src" />
+          <img
+            v-for="gallery of GALLERIES"
+            :key="gallery.src"
+            :src="gallery.src"
+          />
         </div>
       </div>
     </div>

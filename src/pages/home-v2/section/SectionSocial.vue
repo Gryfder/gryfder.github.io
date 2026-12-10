@@ -9,7 +9,11 @@ import SectionTitle from '../components/SectionTitle.vue';
   <div class="page-home-section-social">
     <SectionTitle>Find Me</SectionTitle>
     <div class="page-home-socials">
-      <CardSocial v-for="social of SOCIALS" :key="social.title" :item="social" />
+      <CardSocial
+        v-for="social of SOCIALS"
+        :key="social.title"
+        :item="social"
+      />
     </div>
   </div>
 </template>

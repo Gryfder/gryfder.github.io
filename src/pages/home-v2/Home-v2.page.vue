@@ -27,7 +27,10 @@ const isWide = computed(() => width.value > 810);
   <div ref="selfRef" class="page-home" :data-wide="isWide">
     <img class="page-home-background" src="@/assets/gallery/gallery-13.png" />
 
-    <div class="page-home-body" :style="{ zIndex: '1', paddingTop: `${paddingTop}px` }">
+    <div
+      class="page-home-body"
+      :style="{ zIndex: '1', paddingTop: `${paddingTop}px` }"
+    >
       <HomeHeader />
       <SectionSocialV2 />
       <SectionGallery />

@@ -70,14 +70,24 @@ export const SOCIALS: SocialModel[] = [
     handler: 'Gryfder',
     href: 'http://xhslink.com/m/5HxblmgdceW',
   },
-  { icon: BILIBILI_ICON, title: 'Bilibili', handler: '閤屴怤德', href: 'https://b23.tv/JmyZSl2' },
+  {
+    icon: BILIBILI_ICON,
+    title: 'Bilibili',
+    handler: '閤屴怤德',
+    href: 'https://b23.tv/JmyZSl2',
+  },
   {
     icon: FURAFFINITY_ICON,
     title: 'Furaffinity',
     handler: 'Gryfder',
     href: 'https://www.furaffinity.net/user/gryfder/',
   },
-  { icon: BARQ_ICON, title: 'Barq', handler: '@Gryfder', href: 'https://barq.app/@Gryfder' },
+  {
+    icon: BARQ_ICON,
+    title: 'Barq',
+    handler: '@Gryfder',
+    href: 'https://barq.app/@Gryfder',
+  },
   {
     icon: BUMP_ICON,
     title: 'Bump',
