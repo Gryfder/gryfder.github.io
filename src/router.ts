@@ -1,15 +1,15 @@
 import type { Component } from 'vue';
 import { createRouter, createWebHistory } from 'vue-router';
 
-import { FEATURE_HOME_V2 } from './feature-flag';
+import { FEATURE_HOME_V2 } from './env';
 
-export interface NavigationModel {
+export type NavigationType = {
   readonly id: string;
   readonly path: string;
   readonly component: () => Component;
-}
+};
 
-export const HOME: NavigationModel = {
+export const HOME: NavigationType = {
   id: 'home',
   path: '/',
   component: () =>

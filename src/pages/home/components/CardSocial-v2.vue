@@ -1,40 +1,75 @@
 <script setup lang="ts">
 import type { SocialType } from '@/model/social.model';
 
-withDefaults(defineProps<{ item: SocialType }>(), {});
+const { useThin = false } = defineProps<{
+  item: SocialType;
+  useThin?: boolean;
+}>();
 </script>
 
 <template>
-  <a class="card-social-v2" :href="item.href" target="_blank">
-    <img :src="item.icon" />
+  <a
+    class="card-social-v2"
+    :data-thin="useThin"
+    :href="item.href"
+    :title="item.title"
+    :aria-label="item.title"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <img :src="item.icon" alt="" />
   </a>
 </template>
 
 <style lang="scss" scoped>
 .card-social-v2 {
-  width: 3.2rem;
-  height: 3.2rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
 
   display: grid;
   place-items: center;
+  flex-shrink: 0;
 
-  font-size: 0.8rem;
-  text-align: start;
-  border-radius: 50%;
-  aspect-ratio: 1/1;
-  transition: all 200ms ease;
-  background-color: hsla(207, 56%, 85%, 0.8);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 2px 6px rgba(85, 104, 228, 0.04);
 
-  & > img {
-    width: 50%;
-    height: 50%;
+  transition:
+    transform 200ms ease,
+    background-color 200ms ease,
+    box-shadow 200ms ease;
 
-    object-fit: contain;
+  &[data-thin='true'] {
+    width: 2.5rem;
+    height: 2.5rem;
   }
 
-  &:hover {
-    background-color: white;
-    transform: scale(1.1);
+  & > img {
+    width: 48%;
+    height: 48%;
+    display: block;
+    object-fit: contain;
+    opacity: 0.85;
+    transition: opacity 200ms ease;
+  }
+
+  &:hover,
+  &:focus-visible {
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    transform: translateY(-1px) scale(1.03);
+    box-shadow: 0 4px 12px -2px rgba(85, 104, 228, 0.12);
+
+    & > img {
+      opacity: 1;
+    }
+  }
+
+  &:active {
+    transform: translateY(0) scale(0.97);
   }
 }
 </style>

@@ -9,7 +9,6 @@
 <style lang="scss" scoped>
 .section-title {
   width: 100%;
-  padding-inline: 1rem;
   font-size: 2rem;
   font-weight: bold;
 }
