@@ -33,9 +33,9 @@ const { useThin = false } = defineProps<{
   flex-shrink: 0;
 
   text-decoration: none;
-  background: rgba(245, 248, 255, 0.88);
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow: 0 3px 10px -2px rgba(15, 30, 75, 0.14);
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 3px 10px -2px var(--color-shadow);
 
   transition:
     transform 200ms ease,
@@ -58,10 +58,10 @@ const { useThin = false } = defineProps<{
   &:hover,
   &:focus-visible {
     outline: none;
-    background: #ffffff;
-    border-color: rgba(255, 255, 255, 0.95);
+    background: var(--color-surface-hover);
+    border-color: var(--color-border-hover);
     transform: translateY(-1px) scale(1.03);
-    box-shadow: 0 6px 16px -2px rgba(15, 30, 75, 0.22);
+    box-shadow: 0 6px 16px -2px var(--color-shadow);
   }
 
   &:active {

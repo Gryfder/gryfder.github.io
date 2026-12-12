@@ -65,7 +65,7 @@ const isThin = computed(() => width.value < 500);
 <style scoped lang="scss">
 .home-header-section {
   width: 100%;
-  color: #1e2235;
+  color: var(--color-text);
 
   .home-header-banner {
     position: relative;
@@ -127,7 +127,9 @@ const isThin = computed(() => width.value < 500);
       flex-shrink: 0;
 
       border-radius: 1.5rem;
-      box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.9);
+      box-shadow:
+        0 0 0 1px var(--color-border),
+        0 8px 24px -4px rgba(0, 0, 0, 0.75);
 
       object-fit: cover;
     }

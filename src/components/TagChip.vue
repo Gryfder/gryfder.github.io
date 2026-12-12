@@ -23,7 +23,9 @@ defineSlots<{ default?: () => unknown; icon?: () => unknown }>();
   font-weight: 500;
   line-height: 1.3;
 
-  background: rgba(245, 248, 255, 0.62);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
 
   .tag-chip-icon {
     display: inline-flex;
