@@ -43,11 +43,6 @@ const { useThin = false } = defineProps<{
     border-color 200ms ease,
     box-shadow 200ms ease;
 
-  &[data-thin='true'] {
-    width: 2.5rem;
-    height: 2.5rem;
-  }
-
   & > img {
     width: 48%;
     height: 48%;
