@@ -33,13 +33,14 @@ const { useThin = false } = defineProps<{
   flex-shrink: 0;
 
   text-decoration: none;
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 2px 6px rgba(85, 104, 228, 0.04);
+  background: rgba(245, 248, 255, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 3px 10px -2px rgba(15, 30, 75, 0.14);
 
   transition:
     transform 200ms ease,
     background-color 200ms ease,
+    border-color 200ms ease,
     box-shadow 200ms ease;
 
   &[data-thin='true'] {
@@ -52,20 +53,15 @@ const { useThin = false } = defineProps<{
     height: 48%;
     display: block;
     object-fit: contain;
-    opacity: 0.85;
-    transition: opacity 200ms ease;
   }
 
   &:hover,
   &:focus-visible {
     outline: none;
-    background: rgba(255, 255, 255, 0.85);
+    background: #ffffff;
+    border-color: rgba(255, 255, 255, 0.95);
     transform: translateY(-1px) scale(1.03);
-    box-shadow: 0 4px 12px -2px rgba(85, 104, 228, 0.12);
-
-    & > img {
-      opacity: 1;
-    }
+    box-shadow: 0 6px 16px -2px rgba(15, 30, 75, 0.22);
   }
 
   &:active {

@@ -91,6 +91,21 @@ const isThin = computed(() => width.value < 500);
       object-fit: cover;
       display: block;
     }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: auto 0 0;
+      height: 55%;
+      pointer-events: none;
+
+      background: linear-gradient(
+        to top,
+        var(--color-background) 0%,
+        color-mix(in srgb, var(--color-background) 60%, transparent) 40%,
+        transparent 100%
+      );
+    }
   }
 
   .home-header-content {
@@ -151,7 +166,6 @@ const isThin = computed(() => width.value < 500);
         flex-wrap: wrap;
         align-items: center;
         font-size: 0.9rem;
-        opacity: 0.9;
       }
     }
   }

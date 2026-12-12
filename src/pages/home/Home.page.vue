@@ -30,13 +30,6 @@ const selfWide = computed(() => width.value > 810);
   flex-direction: column;
   align-items: center;
 
-  background: radial-gradient(circle at 50% 6rem, #5568e4, transparent 30%);
-  background: radial-gradient(
-    ellipse 60% 25rem at 50% 0rem,
-    rgba(85, 104, 228, 0.3),
-    transparent 70%
-  );
-
   .page-home-body {
     width: 100%;
     z-index: 1;

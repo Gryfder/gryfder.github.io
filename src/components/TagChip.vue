@@ -20,10 +20,10 @@ defineSlots<{ default?: () => unknown; icon?: () => unknown }>();
   padding: 0.3em 0.6em;
   border-radius: 0.5rem;
   font-size: 0.9rem;
+  font-weight: 500;
   line-height: 1.3;
 
-  background: color-mix(in srgb, currentColor 6%, transparent);
-  border: 1px solid color-mix(in srgb, currentColor 10%, transparent);
+  background: rgba(245, 248, 255, 0.62);
 
   .tag-chip-icon {
     display: inline-flex;
@@ -43,6 +43,7 @@ defineSlots<{ default?: () => unknown; icon?: () => unknown }>();
       display: block;
     }
   }
+
   .tag-chip-icon:empty {
     display: none;
   }
